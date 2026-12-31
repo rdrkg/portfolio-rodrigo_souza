@@ -110,6 +110,18 @@ nav,.about,footer{padding-inline:max(var(--x),calc((100% - 1440px)/2))}
 @media(max-width:360px){.logo{font-size:17px}.wink{width:20px;height:28px;margin-right:7px}.links{font-size:10px;letter-spacing:0}.lang button{min-width:34px}}
 @media(hover:none){.card{height:100%}.card:hover{flex-grow:1}.dots button{position:relative}.dots button::before{content:"";position:absolute;inset:-12px -4px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stage img{transition:none}.stage:hover img{transform:none}.track{animation:none}.js .rv,.js .rv.in,.js .rv.out-top,.js .rv.out-bottom{opacity:1;transform:none;transition:none}.js .rvg .pill{opacity:1;translate:0;transition:none}.card{transition:none}.hero.intro *{animation:none!important}.lang-thumb{transition:none}body.lang-swap *,body.lang-in *{animation:none!important}}
+/* ajustes finos: notebook e mobile */
+@media(min-width:1024px){.hero p{margin:18px 0 clamp(14px,2.4vw,32px)}.tools .sep{height:24px;background:#ffffff45}}
+@media(min-width:1024px) and (max-width:1366px){.card .tags{gap:5px}.card .tags span{padding:3px 9px;font-size:9.5px;white-space:nowrap}}
+@media(max-width:720px){.links{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;width:100%;font-size:clamp(9.5px,2.7vw,11px);letter-spacing:.02em;gap:6px}.links a{white-space:nowrap}.links .out{padding:4px 10px;white-space:nowrap}
+.hero{padding-top:108px}
+.pg{height:clamp(380px,58svh,480px)}.more{margin-top:20px}
+.tools{gap:18px 16px}.tools .grp{width:100%;gap:14px;row-gap:16px;justify-content:flex-start}.tools .sep{display:none}.tools .grp~.grp{margin-top:6px}}
+@media(max-width:600px){.pills{display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%}.pills .pill{width:100%;justify-content:center;padding:13px 12px;font-size:12px}}
+@media(max-width:360px){.pills .pill{gap:6px;padding-inline:6px;letter-spacing:.03em;font-size:11px}}
+.tools span[title="Microsoft PowerPoint"] path{stroke:currentColor;stroke-width:.55;stroke-linejoin:round}
+@media(max-width:720px){.tools .grp{column-gap:clamp(8px,calc((100vw - 40px - 224px)/7),14px)}
+.dots{width:100%;gap:6px}.dots button{flex:1 1 0;width:auto;min-width:0}.dots .on{flex-grow:1.8;width:auto}}
 </style><script>document.documentElement.classList.add('js')</script></head><body>
 <nav><a class="logo" href="#top" aria-label="Rodrigo Souza"><span class="wink" aria-hidden="true">;)</span>Rodrigo<b>Souza</b></a><div class="links"><a href="#projetos" data-en="Work">Projetos</a><a href="#sobre" data-en="About">Sobre mim</a><a href="./curriculo-rodrigo-souza.pdf" target="_blank" rel="noopener" data-en="Résumé">Currículo</a><a class="out" href="#contato" data-en="Contact">Contato</a></div><div class="lang" data-l="pt"><span class="lang-thumb" aria-hidden="true"></span><button data-l="pt">PT</button><button data-l="en">EN</button></div></nav>
 <header class="hero intro" id="top"><h2 data-en="Creative &amp;<br>Art Direction<span class='ac'>.</span>">Direção Criativa &amp;<br>de Arte<span class="ac">.</span></h2><p data-en="Art direction, branding and creative strategy. Between brands, ideas and people.">Direção de arte, branding e estratégia criativa. Entre marcas, ideias e pessoas.</p><h1 id="name" aria-label="Rodrigo Souza"><span>Rodrigo</span><b>Souza</b></h1><div class="city">São Paulo, BR</div></header>
