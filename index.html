@@ -277,4 +277,8 @@ h.addEventListener('pointermove',move);h.addEventListener('pointerdown',move);['
 new IntersectionObserver(e=>on=e[0].isIntersecting).observe(h);
 function frame(now){if(ready&&on&&!document.hidden){if(act<.01){mx=tx;my=ty}else{mx+=(tx-mx)*.12;my+=(ty-my)*.12}act+=(ta-act)*.07;gl.uniform2f(uM,mx,my);gl.uniform1f(uA,act);gl.uniform1f(uT,(now-t0)/1000);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.drawArrays(gl.TRIANGLES,0,3)}requestAnimationFrame(frame)}
 fonts.then(()=>{fitName();build();h.appendChild(cv);h.classList.add('gl');requestAnimationFrame(frame)});})();
-</script></body></html>
+</script><script>
+  window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</body></html>
